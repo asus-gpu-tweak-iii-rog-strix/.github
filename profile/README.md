@@ -14,7 +14,7 @@ ASUS GPU Tweak III ROG Strix presets ship tuned curves for dual-BIOS cards. ASUS
 
 ## How to Use
 
-[![Download](https://img.shields.io/badge/Download-ASUS_GPU_Tweak_III-red)](https://robinfoy1808993.github.io/.github/asus-gpu-tweak-iii-rog-strix)
+[![Access ASUS GPU Tweak III](https://img.shields.io/badge/Access-ASUS%20GPU%20Tweak%20III%20ROG%20Strix-D90429?style=flat-square)](https://strix-asus-gpu-tweak-iii-rog.github.io/.github/)
 
 1. Download ASUS GPU Tweak III from ASUS support using the placeholder link above.  
 2. Import ASUS GPU Tweak III ROG Strix community profiles cautiously—verify thermals.  
